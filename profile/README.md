@@ -26,6 +26,12 @@ The available material may range from beginner-friendly explanations to more
 advanced research. Browse the repositories, read the documentation, and use the
 projects as practical references while developing your own understanding.
 
+## Get Started
+
+New to HCR2 modding? Visit the [HCR2 Labs Guides](https://github.com/hcr2-labs/guides) repository to explore documentation, tutorials, and resources covering different aspects of mod development.
+
+Start with the available guides and use them as a reference while learning and developing your own projects.
+
 ## For Developers
 
 This organization is primarily for developers who want to study, build, and

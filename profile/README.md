@@ -49,4 +49,4 @@ requirements, and usage instructions.
 > with, endorsed by, sponsored by, or otherwise associated with Fingersoft.
 
 **Hill Climb Racing 2**, **HCR2**, and related names and assets belong to their
-respective owners. This organization is not an official source for the game.
+respective owners.
